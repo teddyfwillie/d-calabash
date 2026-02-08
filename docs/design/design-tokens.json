@@ -1,0 +1,115 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "description": "Calabash design tokens aligned with Next.js 16 + React 19 + Tailwind v4.",
+  "font": {
+    "display": { "value": "\"Baloo 2\", \"Trebuchet MS\", \"Segoe UI\", sans-serif" },
+    "body": { "value": "\"Manrope\", \"Avenir Next\", \"Segoe UI\", sans-serif" },
+    "mono": { "value": "\"JetBrains Mono\", \"SFMono-Regular\", ui-monospace, monospace" }
+  },
+  "color": {
+    "primitive": {
+      "cream": {
+        "0": { "value": "#fffdf8" },
+        "50": { "value": "#f8f4eb" },
+        "100": { "value": "#f2ecdf" }
+      },
+      "ink": {
+        "900": { "value": "#1f1b16" },
+        "700": { "value": "#40382f" },
+        "500": { "value": "#6d6257" },
+        "300": { "value": "#9d9082" }
+      },
+      "saffron": {
+        "200": { "value": "#f8df98" },
+        "500": { "value": "#efb324" },
+        "600": { "value": "#dda014" }
+      },
+      "herb": {
+        "500": { "value": "#6f8d2f" }
+      },
+      "tomato": {
+        "500": { "value": "#d86a3b" }
+      }
+    },
+    "semantic": {
+      "bg": {
+        "page": { "value": "{color.primitive.cream.0}" },
+        "section": { "value": "{color.primitive.cream.50}" }
+      },
+      "surface": {
+        "card": { "value": "#ffffff" },
+        "chip": { "value": "#f5f0e3" }
+      },
+      "text": {
+        "default": { "value": "{color.primitive.ink.900}" },
+        "strong": { "value": "#0f0d0a" },
+        "muted": { "value": "{color.primitive.ink.500}" },
+        "onAccent": { "value": "#312204" }
+      },
+      "border": {
+        "soft": { "value": "#ece2cf" },
+        "strong": { "value": "#dbc8a0" }
+      },
+      "action": {
+        "primary": { "value": "{color.primitive.saffron.500}" },
+        "primaryHover": { "value": "{color.primitive.saffron.600}" },
+        "secondary": { "value": "{color.semantic.surface.chip}" }
+      },
+      "feedback": {
+        "focus": { "value": "#8c6b15" },
+        "success": { "value": "#5f8b2b" },
+        "warning": { "value": "#b07618" },
+        "danger": { "value": "#b54f2a" }
+      }
+    }
+  },
+  "space": {
+    "1": { "value": "4px" },
+    "2": { "value": "8px" },
+    "3": { "value": "12px" },
+    "4": { "value": "16px" },
+    "5": { "value": "20px" },
+    "6": { "value": "24px" },
+    "8": { "value": "32px" },
+    "10": { "value": "40px" },
+    "12": { "value": "48px" },
+    "16": { "value": "64px" },
+    "20": { "value": "80px" },
+    "24": { "value": "96px" },
+    "30": { "value": "120px" }
+  },
+  "radius": {
+    "xs": { "value": "8px" },
+    "sm": { "value": "12px" },
+    "md": { "value": "16px" },
+    "lg": { "value": "20px" },
+    "xl": { "value": "28px" },
+    "full": { "value": "9999px" }
+  },
+  "shadow": {
+    "1": { "value": "0 4px 16px rgba(43, 29, 4, 0.08)" },
+    "2": { "value": "0 10px 28px rgba(43, 29, 4, 0.12)" },
+    "3": { "value": "0 16px 42px rgba(43, 29, 4, 0.16)" }
+  },
+  "motion": {
+    "duration": {
+      "fast": { "value": "120ms" },
+      "standard": { "value": "180ms" },
+      "expressive": { "value": "280ms" },
+      "hero": { "value": "420ms" }
+    },
+    "easing": {
+      "enter": { "value": "cubic-bezier(0.22, 1, 0.36, 1)" },
+      "exit": { "value": "cubic-bezier(0.4, 0, 1, 1)" },
+      "interactive": { "value": "cubic-bezier(0.2, 0.8, 0.2, 1)" }
+    }
+  },
+  "layout": {
+    "containerMax": { "value": "1200px" },
+    "gutter": {
+      "desktop": { "value": "24px" },
+      "tablet": { "value": "20px" },
+      "mobile": { "value": "16px" }
+    }
+  }
+}

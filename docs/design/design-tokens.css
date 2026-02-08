@@ -1,0 +1,146 @@
+/* Calabash Design Tokens
+   Source of truth for CSS/Tailwind v4 integration.
+*/
+
+:root {
+  /* Typography families */
+  --font-display: "Baloo 2", "Trebuchet MS", "Segoe UI", sans-serif;
+  --font-body: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", ui-monospace, monospace;
+
+  /* Color primitives */
+  --color-cream-0: #fffdf8;
+  --color-cream-50: #f8f4eb;
+  --color-cream-100: #f2ecdf;
+
+  --color-ink-900: #1f1b16;
+  --color-ink-700: #40382f;
+  --color-ink-500: #6d6257;
+  --color-ink-300: #9d9082;
+
+  --color-saffron-500: #efb324;
+  --color-saffron-600: #dda014;
+  --color-saffron-200: #f8df98;
+
+  --color-herb-500: #6f8d2f;
+  --color-tomato-500: #d86a3b;
+
+  --color-white: #ffffff;
+  --color-black: #121212;
+
+  /* Semantic color tokens */
+  --color-bg-page: var(--color-cream-0);
+  --color-bg-section: var(--color-cream-50);
+  --color-surface-card: var(--color-white);
+  --color-surface-chip: #f5f0e3;
+
+  --color-text-default: var(--color-ink-900);
+  --color-text-strong: #0f0d0a;
+  --color-text-muted: var(--color-ink-500);
+  --color-text-on-accent: #312204;
+
+  --color-border-soft: #ece2cf;
+  --color-border-strong: #dbc8a0;
+
+  --color-action-primary: var(--color-saffron-500);
+  --color-action-primary-hover: var(--color-saffron-600);
+  --color-action-secondary: var(--color-surface-chip);
+
+  --color-focus-ring: #8c6b15;
+  --color-success: #5f8b2b;
+  --color-warning: #b07618;
+  --color-danger: #b54f2a;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-30: 120px;
+
+  /* Radius */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-1: 0 4px 16px rgba(43, 29, 4, 0.08);
+  --shadow-2: 0 10px 28px rgba(43, 29, 4, 0.12);
+  --shadow-3: 0 16px 42px rgba(43, 29, 4, 0.16);
+
+  /* Borders */
+  --border-thin: 1px;
+  --border-medium: 1.5px;
+  --border-strong: 2px;
+
+  /* Motion */
+  --duration-fast: 120ms;
+  --duration-standard: 180ms;
+  --duration-expressive: 280ms;
+  --duration-hero: 420ms;
+
+  --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-interactive: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Layout */
+  --container-max: 1200px;
+  --gutter-desktop: 24px;
+  --gutter-tablet: 20px;
+  --gutter-mobile: 16px;
+
+  /* Component-specific semantic tokens */
+  --hero-orbit-ring: #f0e6d3;
+  --card-rating-star: #f1b326;
+  --tab-active-bg: #f5d780;
+  --tab-active-text: #3f2d07;
+}
+
+/* Tailwind v4 bridge */
+@theme inline {
+  --font-display: var(--font-display);
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-mono);
+
+  --color-background: var(--color-bg-page);
+  --color-foreground: var(--color-text-default);
+
+  --color-page: var(--color-bg-page);
+  --color-section: var(--color-bg-section);
+  --color-card: var(--color-surface-card);
+  --color-chip: var(--color-surface-chip);
+
+  --color-text-default: var(--color-text-default);
+  --color-text-muted: var(--color-text-muted);
+
+  --color-primary: var(--color-action-primary);
+  --color-primary-hover: var(--color-action-primary-hover);
+
+  --radius-card: var(--radius-lg);
+  --radius-panel: var(--radius-xl);
+
+  --shadow-card: var(--shadow-1);
+  --shadow-raised: var(--shadow-2);
+
+  --spacing-section: var(--space-20);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 1ms;
+    --duration-standard: 1ms;
+    --duration-expressive: 1ms;
+    --duration-hero: 1ms;
+  }
+}
